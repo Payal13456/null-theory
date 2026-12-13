@@ -30,12 +30,28 @@ footer{padding:35px 0 25px}.foot-top{display:flex;justify-content:space-between;
 .chat-panel .chat-foot{font-size:10px;color:#888;text-align:center;padding:0 12px 10px;background:#fff}
 @media(max-width:760px){.contact-actions{margin-top:26px}.contact-actions .btn{margin-top:0}.chat-fab{right:16px;bottom:16px}.chat-panel{right:16px;bottom:76px;width:min(370px,calc(100vw - 32px));height:min(520px,calc(100dvh - 100px));max-height:calc(100vh - 100px)}}
 
+
+.work{background:#f6f6f4}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.work-card{background:#fff;border:1px solid #e6e6e6;padding:28px;min-height:310px;display:flex;flex-direction:column}
+.work-card.featured{border-color:#111}
+.work-meta{display:flex;justify-content:space-between;gap:12px;font-size:10px;font-weight:800;letter-spacing:1.5px;color:#888}
+.work-card h3{font-size:25px;letter-spacing:-1px;margin:44px 0 10px}
+.work-card p{font-size:13px;color:#666;margin:0 0 22px}
+.work-detail{margin-top:auto;border-top:1px solid #eee;padding-top:14px;display:flex;flex-direction:column;gap:4px;font-size:12px}
+.work-detail strong{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#888}
+.work-card>a{font-size:11px;font-weight:800;letter-spacing:1px;margin-top:20px}
+.work-card>a:hover,.partner-note a:hover{text-decoration:underline}
+.partner-note{display:flex;align-items:center;gap:20px;border-top:1px solid #ddd;margin-top:28px;padding-top:22px}
+.partner-note a{font-size:14px;font-weight:800}
+@media(max-width:760px){.work-grid{grid-template-columns:1fr}.work-card{min-height:260px}.work-card h3{margin-top:30px}.partner-note{align-items:flex-start;flex-direction:column;gap:8px}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#" aria-label="NULL THEORY home"><span class="mark">NT</span><span>NULL THEORY<small>TECH SOLUTIONS</small></span></a>
-<nav class="links"><a href="#services">Services</a><a href="#approach">Approach</a><a href="#about">About</a><a class="pill" href="#contact">Let's talk ↗</a></nav>
+<nav class="links"><a href="#services">Services</a><a href="#approach">Approach</a><a href="#work">Our Work</a><a href="#about">About</a><a class="pill" href="#contact">Let's talk ↗</a></nav>
 <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.links').style.display=document.querySelector('.links').style.display==='flex'?'none':'flex'">☰</button>
 </div></header>
 <main>
@@ -63,6 +79,37 @@ footer{padding:35px 0 25px}.foot-top{display:flex;justify-content:space-between;
 <section class="process" id="approach"><div class="wrap"><div class="section-head"><div><div class="kicker">How we work / 03</div><h2>From first conversation to lasting impact.</h2></div><p>A transparent, collaborative process that keeps the focus on outcomes.</p></div>
 <div class="steps"><div class="step"><small>01 — DISCOVER</small><h3>Understand</h3><p>We learn about your users, business, constraints, and desired outcomes.</p></div><div class="step"><small>02 — DEFINE</small><h3>Shape</h3><p>We align on scope, priorities, architecture, and a practical roadmap.</p></div><div class="step"><small>03 — DELIVER</small><h3>Build</h3><p>We develop, test, and refine in focused, visible iterations.</p></div><div class="step"><small>04 — EVOLVE</small><h3>Improve</h3><p>We measure, support, and keep making the product better.</p></div></div>
 </div></section>
+
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="section-head">
+      <div><div class="kicker">Selected work / 04</div><h2>Practical work. Real-world solutions.</h2></div>
+      <p>A snapshot of our project experience and the services we bring to every engagement.</p>
+    </div>
+    <div class="work-grid">
+      <article class="work-card featured">
+        <div class="work-meta"><span>CLIENT PROJECT</span><span>GULF REGION</span></div>
+        <h3>Pipeum.com</h3>
+        <p>A web project delivered for Gulf-region client Irshad Ahemad, using a PHP-based technology stack.</p>
+        <div class="work-detail"><strong>Technology stack</strong><span>Laravel · PHP · MySQL · AWS</span></div>
+        <a href="https://pipeum.com/" target="_blank" rel="noopener">VISIT PROJECT ↗</a>
+      </article>
+      <article class="work-card">
+        <div class="work-meta"><span>ENGINEERING EXPERIENCE</span><span>01</span></div>
+        <h3>PHP & Laravel E-commerce</h3>
+        <p>Development work on e-commerce projects using PHP and Laravel, supporting online business requirements and commerce workflows.</p>
+        <div class="work-detail"><strong>Technology</strong><span>PHP · Laravel</span></div>
+      </article>
+      <article class="work-card">
+        <div class="work-meta"><span>TECHNICAL SERVICES</span><span>02</span></div>
+        <h3>Technical Support</h3>
+        <p>Technical support experience focused on investigating issues, troubleshooting application problems, and helping maintain reliable operations.</p>
+        <div class="work-detail"><strong>Focus</strong><span>Troubleshooting · Issue resolution</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="cta" id="contact"><div class="wrap cta-inner"><div><div class="kicker">Have a challenge in mind?</div><h2>Let's make something matter.</h2></div><div class="contact-actions"><a class="btn" href="https://wa.me/918435153945?text=Hi%20NULL%20THEORY%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">CHAT ON WHATSAPP ↗</a><button class="btn chat-launch" type="button" onclick="openChat()">ASK OUR CHATBOT ✳</button></div></div></section>
 </main>
 <footer><div class="wrap"><div class="foot-top"><a class="footer-brand" href="#">NULL THEORY<span style="font-size:9px;letter-spacing:2px;display:block;color:#777">TECH SOLUTIONS</span></a><div class="foot-note">Thoughtful engineering. Meaningful outcomes.</div></div><div class="foot-bottom"><span>© <span id="year"></span> Null theory Tech solutions. All rights reserved.</span><span>Built with intent.</span></div></div></footer>
