@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Null theory Tech solutions — thoughtful software engineering for ambitious businesses.">
+<title>Null theory Tech solutions | We build what moves you forward</title>
+<style>
+:root{--ink:#111;--muted:#666;--line:#e8e8e8;--paper:#fff;--soft:#f6f6f4;--accent:#c9ff3d;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+header{height:82px;display:flex;align-items:center;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);z-index:10}.nav{display:flex;align-items:center;justify-content:space-between;width:100%}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-1.5px;font-size:22px}.mark{width:34px;height:34px;border:2px solid #111;display:grid;place-items:center;font-size:13px;letter-spacing:-2px;font-weight:900}.brand small{display:block;font-size:8px;letter-spacing:3px;color:#777;font-weight:600;margin-top:-4px}.links{display:flex;gap:30px;align-items:center;font-size:13px;color:#444}.links a:hover{color:#000}.pill{background:#111;color:#fff;padding:12px 18px;border-radius:3px;font-size:12px;font-weight:700;letter-spacing:.2px}.pill:hover{background:#333}.menu{display:none;background:none;border:0;font-size:25px}
+.hero{padding:112px 0 100px;position:relative;overflow:hidden}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:2.8px;font-weight:800;color:#666;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:26px;height:1px;background:#111}.hero h1{font-size:clamp(48px,8vw,100px);line-height:.99;letter-spacing:-6px;max-width:920px;margin:28px 0 26px;font-weight:800}.hero h1 span{color:#8b8b8b}.hero-bottom{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}.hero p{max-width:480px;color:#666;font-size:17px;margin:0}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 21px;border:1px solid #111;font-size:12px;font-weight:800;letter-spacing:.4px}.btn.dark{background:#111;color:#fff}.btn.light{background:#fff}.btn:hover{transform:translateY(-2px)}.hero-stamp{position:absolute;right:2%;top:100px;width:210px;height:210px;border:1px solid #eee;border-radius:50%;display:grid;place-items:center;color:#aaa;font-size:10px;letter-spacing:3px;transform:rotate(18deg)}.hero-stamp b{font-size:52px;color:#111;letter-spacing:-5px}
+.ticker{background:var(--accent);padding:15px 0;overflow:hidden;white-space:nowrap;font-size:11px;font-weight:900;letter-spacing:2px}.ticker span{margin:0 28px}
+section{padding:100px 0}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:flex-end;margin-bottom:48px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:2px;color:#777;font-weight:800}.section-head h2{font-size:clamp(34px,5vw,58px);letter-spacing:-3px;line-height:1.05;margin:14px 0 0;max-width:650px}.section-head p{max-width:330px;color:#666;margin:0;font-size:14px}
+.services{background:var(--soft)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.card{background:#fff;border:1px solid #eaeaea;padding:30px;min-height:245px;transition:.2s}.card:hover{border-color:#111;transform:translateY(-4px)}.num{font-size:11px;color:#999;letter-spacing:1px}.card h3{font-size:22px;letter-spacing:-.7px;margin:38px 0 10px}.card p{font-size:13px;color:#666;margin:0;max-width:290px}.arrow{font-size:22px;float:right}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}.about-grid h2{font-size:clamp(38px,5vw,62px);letter-spacing:-3px;line-height:1.04;margin:15px 0}.about-copy{padding-top:34px;color:#666;font-size:15px}.principles{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:55px}.principle{padding:22px 22px 0 0}.principle strong{display:block;font-size:13px;color:#111;margin-bottom:7px}.principle span{font-size:12px;color:#777}
+.process{background:#111;color:#fff}.process .kicker,.process .section-head p{color:#aaa}.process .section-head h2{color:#fff}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:1px solid #444;padding-top:24px}.step small{color:#aaa;font-size:11px}.step h3{font-size:19px;margin:28px 0 8px}.step p{font-size:12px;color:#aaa;max-width:220px}
+.cta{background:var(--accent);padding:82px 0}.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.cta h2{font-size:clamp(38px,6vw,70px);letter-spacing:-4px;line-height:1;margin:12px 0 0;max-width:720px}.cta .btn{background:#111;color:#fff;border-color:#111;white-space:nowrap}
+footer{padding:35px 0 25px}.foot-top{display:flex;justify-content:space-between;align-items:center;padding-bottom:35px;border-bottom:1px solid var(--line)}.foot-note{color:#777;font-size:12px}.foot-bottom{display:flex;justify-content:space-between;color:#888;font-size:11px;padding-top:20px}.footer-brand{font-size:20px;font-weight:900;letter-spacing:-1px}
+@media(max-width:760px){.wrap{width:min(100% - 34px,var(--max))}.links{display:none}.menu{display:block}.hero{padding:82px 0 75px}.hero h1{letter-spacing:-3px}.hero-stamp{width:115px;height:115px;right:-30px;top:35px;opacity:.45}.hero-stamp b{font-size:30px}.hero-bottom,.section-head,.cta-inner{display:block}.hero-actions{margin-top:28px}.section-head p{margin-top:20px}.cards{grid-template-columns:1fr}.card{min-height:205px}.about-grid{grid-template-columns:1fr;gap:10px}.about-copy{padding-top:0}.principles{grid-template-columns:1fr;gap:20px}.steps{grid-template-columns:1fr 1fr}.cta .btn{margin-top:28px}.foot-top,.foot-bottom{align-items:flex-start;gap:15px;flex-direction:column}section{padding:75px 0}}
+
+.contact-actions{display:flex;gap:12px;flex-wrap:wrap}.chat-launch{background:transparent;cursor:pointer;font-family:inherit}
+.chat-fab{position:fixed;right:24px;bottom:24px;z-index:30;border:0;border-radius:999px;background:#111;color:#fff;padding:15px 20px;font-weight:800;font-size:12px;letter-spacing:.3px;box-shadow:0 8px 28px #0002;cursor:pointer}
+.chat-panel{position:fixed;right:24px;bottom:86px;width:min(370px,calc(100vw - 32px));height:480px;max-height:calc(100vh - 115px);background:#fff;border:1px solid #ddd;box-shadow:0 18px 60px #0002;z-index:31;display:none;flex-direction:column;border-radius:8px;overflow:hidden}
+.chat-panel.open{display:flex}.chat-head{background:#111;color:#fff;padding:17px 18px;display:flex;justify-content:space-between;align-items:center}
+.chat-head strong{font-size:14px;letter-spacing:.3px}.chat-head small{display:block;color:#bbb;font-size:11px;margin-top:3px}.chat-close{background:none;color:#fff;border:0;font-size:23px;cursor:pointer}
+.chat-body{padding:16px;overflow:auto;flex:1;background:#fafafa}.msg{font-size:13px;line-height:1.5;padding:11px 13px;border-radius:8px;margin:0 0 10px;max-width:88%;white-space:pre-line}.bot{background:#eee;color:#222}.user{background:#111;color:#fff;margin-left:auto}
+.chat-options{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}.chat-options button{border:1px solid #bbb;background:#fff;border-radius:20px;padding:8px 11px;font-size:11px;cursor:pointer}.chat-options button:hover{border-color:#111;background:#f1f1f1}
+.chat-input{display:flex;gap:8px;padding:12px;border-top:1px solid #eee}.chat-input input{min-width:0;flex:1;border:1px solid #ddd;padding:11px;font-size:13px;border-radius:4px}.chat-input button{background:#111;color:#fff;border:0;padding:0 14px;border-radius:4px;font-weight:700;cursor:pointer}
+.chat-foot{font-size:10px;color:#888;text-align:center;padding:0 12px 10px;background:#fff}
+@media(max-width:760px){.contact-actions{margin-top:26px}.contact-actions .btn{margin-top:0}.chat-fab{right:16px;bottom:16px}.chat-panel{right:16px;bottom:76px}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#" aria-label="NULL THEORY home"><span class="mark">NT</span><span>NULL THEORY<small>TECH SOLUTIONS</small></span></a>
+<nav class="links"><a href="#services">Services</a><a href="#approach">Approach</a><a href="#about">About</a><a class="pill" href="#contact">Let's talk ↗</a></nav>
+<button class="menu" aria-label="Open navigation" onclick="document.querySelector('.links').style.display=document.querySelector('.links').style.display==='flex'?'none':'flex'">☰</button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Independent technology partner</div>
+<h1>Ideas deserve<br><span>better engineering.</span></h1>
+<div class="hero-bottom"><p>We design and build thoughtful digital products, dependable software, and technology that helps ambitious businesses move forward.</p><div class="hero-actions"><a class="btn dark" href="#contact">START A PROJECT ↗</a><a class="btn light" href="#services">EXPLORE SERVICES ↓</a></div></div>
+<div class="hero-stamp"><div><b>NT</b><br>THINK • BUILD • EVOLVE</div></div>
+</div></section>
+<div class="ticker"><span>SOFTWARE ENGINEERING</span> ✳ <span>PRODUCT DEVELOPMENT</span> ✳ <span>CLOUD & AI</span> ✳ <span>BUILT WITH INTENT</span> ✳ <span>SOFTWARE ENGINEERING</span></div>
+<section class="services" id="services"><div class="wrap">
+<div class="section-head"><div><div class="kicker">What we do / 01</div><h2>Technology that works as hard as you do.</h2></div><p>From the first product idea to the systems that support your growth, we turn complex challenges into clear, useful solutions.</p></div>
+<div class="cards">
+<article class="card"><span class="num">01 / DIGITAL PRODUCTS</span><span class="arrow">↗</span><h3>Web & App Development</h3><p>Modern web applications and digital experiences built around your users, goals, and business needs.</p></article>
+<article class="card"><span class="num">02 / ENGINEERING</span><span class="arrow">↗</span><h3>Custom Software</h3><p>Purpose-built platforms, APIs, and integrations designed for maintainability and long-term value.</p></article>
+<article class="card"><span class="num">03 / INTELLIGENCE</span><span class="arrow">↗</span><h3>AI & Automation</h3><p>Practical AI features and workflow automation that reduce repetitive work and unlock new possibilities.</p></article>
+<article class="card"><span class="num">04 / INFRASTRUCTURE</span><span class="arrow">↗</span><h3>Cloud & DevOps</h3><p>Cloud-ready architecture, deployment workflows, and infrastructure that can evolve with your product.</p></article>
+<article class="card"><span class="num">05 / EXPERIENCE</span><span class="arrow">↗</span><h3>UI Engineering</h3><p>Accessible, responsive interfaces that balance thoughtful design with reliable front-end engineering.</p></article>
+<article class="card"><span class="num">06 / CONTINUITY</span><span class="arrow">↗</span><h3>Support & Evolution</h3><p>Ongoing improvements, performance tuning, and technical partnership beyond the initial launch.</p></article>
+</div></div></section>
+<section id="about"><div class="wrap">
+<div class="about-grid"><div><div class="kicker">A different kind of partner / 02</div><h2>Less noise.<br>More meaningful<br>technology.</h2></div><div class="about-copy"><p>Null theory Tech solutions is a software development brand built around a simple belief: good technology should make things clearer, simpler, and more useful.</p><p>We bring product thinking and engineering discipline together to help teams move from uncertainty to working software. No unnecessary complexity. Just considered decisions and purposeful execution.</p></div></div>
+<div class="principles"><div class="principle"><strong>Think clearly</strong><span>Understand the problem before choosing the technology.</span></div><div class="principle"><strong>Build responsibly</strong><span>Make quality, security, and maintainability part of the process.</span></div><div class="principle"><strong>Keep improving</strong><span>Learn, iterate, and make every release count.</span></div></div>
+</div></section>
+<section class="process" id="approach"><div class="wrap"><div class="section-head"><div><div class="kicker">How we work / 03</div><h2>From first conversation to lasting impact.</h2></div><p>A transparent, collaborative process that keeps the focus on outcomes.</p></div>
+<div class="steps"><div class="step"><small>01 — DISCOVER</small><h3>Understand</h3><p>We learn about your users, business, constraints, and desired outcomes.</p></div><div class="step"><small>02 — DEFINE</small><h3>Shape</h3><p>We align on scope, priorities, architecture, and a practical roadmap.</p></div><div class="step"><small>03 — DELIVER</small><h3>Build</h3><p>We develop, test, and refine in focused, visible iterations.</p></div><div class="step"><small>04 — EVOLVE</small><h3>Improve</h3><p>We measure, support, and keep making the product better.</p></div></div>
+</div></section>
+<section class="cta" id="contact"><div class="wrap cta-inner"><div><div class="kicker">Have a challenge in mind?</div><h2>Let's make something matter.</h2></div><div class="contact-actions"><a class="btn" href="https://wa.me/918435153945?text=Hi%20NULL%20THEORY%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener">CHAT ON WHATSAPP ↗</a><button class="btn chat-launch" type="button" onclick="openChat()">ASK OUR CHATBOT ✳</button></div></div></section>
+</main>
+<footer><div class="wrap"><div class="foot-top"><a class="footer-brand" href="#">NULL THEORY<span style="font-size:9px;letter-spacing:2px;display:block;color:#777">TECH SOLUTIONS</span></a><div class="foot-note">Thoughtful engineering. Meaningful outcomes.</div></div><div class="foot-bottom"><span>© <span id="year"></span> Null theory Tech solutions. All rights reserved.</span><span>Built with intent.</span></div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+
+<button class="chat-fab" type="button" onclick="openChat()">CHAT WITH US ✳</button>
+<section class="chat-panel" id="chatPanel" aria-label="NULL THEORY chatbot" aria-live="polite">
+  <div class="chat-head">
+    <div><strong>NULL THEORY ASSISTANT</strong><small>Here to help with your next idea</small></div>
+    <button class="chat-close" type="button" aria-label="Close chat" onclick="closeChat()">×</button>
+  </div>
+  <div class="chat-body" id="chatBody">
+    <div class="msg bot">Hello! Welcome to Null theory Tech solutions. What would you like to explore?</div>
+    <div class="chat-options">
+      <button onclick="botChoice('Our services')">Our services</button>
+      <button onclick="botChoice('Discuss a project')">Discuss a project</button>
+      <button onclick="botChoice('Technology expertise')">Technology expertise</button>
+      <button onclick="botChoice('Talk to a person')">Talk to a person</button>
+    </div>
+  </div>
+  <form class="chat-input" onsubmit="sendChat(event)">
+    <input id="chatText" type="text" placeholder="Type your question..." autocomplete="off" aria-label="Type your question">
+    <button type="submit">SEND</button>
+  </form>
+  <div class="chat-foot">Automated assistant · For a direct conversation, use WhatsApp.</div>
+</section>
+
+<script>
+const chatPanel = document.getElementById('chatPanel');
+const chatBody = document.getElementById('chatBody');
+function openChat(){chatPanel.classList.add('open');document.getElementById('chatText').focus();}
+function closeChat(){chatPanel.classList.remove('open');}
+function addMessage(text,kind){const el=document.createElement('div');el.className='msg '+kind;el.textContent=text;chatBody.appendChild(el);chatBody.scrollTop=chatBody.scrollHeight;}
+function addOptions(items){const wrap=document.createElement('div');wrap.className='chat-options';items.forEach(item=>{const b=document.createElement('button');b.type='button';b.textContent=item;b.onclick=()=>botChoice(item);wrap.appendChild(b);});chatBody.appendChild(wrap);chatBody.scrollTop=chatBody.scrollHeight;}
+function whatsapp(text){const url='https://wa.me/918435153945?text='+encodeURIComponent(text||'Hi NULL THEORY, I would like to discuss a project.');window.open(url,'_blank','noopener');}
+function botChoice(choice){
+ addMessage(choice,'user');
+ let answer='';
+ const q=choice.toLowerCase();
+ if(q.includes('service')) answer='We work across web and app development, custom software, AI and workflow automation, cloud and DevOps, UI engineering, and ongoing support.';
+ else if(q.includes('project')) answer='Great! Tell us briefly what you are looking to build, your goals, and your expected timeline. You can share the details with our team on WhatsApp.';
+ else if(q.includes('technology')) answer='Our engineering capabilities include modern web technologies, APIs and integrations, cloud infrastructure, and practical AI and automation solutions. Share your preferred stack or requirements and we can discuss the right approach.';
+ else if(q.includes('person') || q.includes('whatsapp')) {answer='Of course. Tap below to start a direct WhatsApp conversation with NULL THEORY.';}
+ else answer='Thanks for your question. I can help with our services, technology capabilities, or starting a project. For detailed or project-specific questions, our team can help directly on WhatsApp.';
+ addMessage(answer,'bot');
+ if(q.includes('project')||q.includes('person')||q.includes('whatsapp')) addOptions(['Continue on WhatsApp']);
+ else addOptions(['Our services','Discuss a project','Talk to a person']);
+}
+function sendChat(event){
+ event.preventDefault();const input=document.getElementById('chatText');const value=input.value.trim();if(!value)return;
+ addMessage(value,'user');input.value='';
+ addMessage('Thanks for sharing that. This website assistant can answer general questions, but our team can give you a tailored response. Would you like to continue on WhatsApp?','bot');
+ addOptions(['Continue on WhatsApp','Our services']);
+}
+chatBody.addEventListener('click',function(e){if(e.target.matches('button')&&e.target.textContent==='Continue on WhatsApp'){whatsapp('Hi NULL THEORY, I chatted with your website assistant and would like to discuss a project.');}});
+</script>
+</body></html>
